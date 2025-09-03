@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+h1, a{
+    font-family: "Asimovian";
+}
+
+body{
+    background: linear-gradient(90deg,rgba(196, 202, 204, 1) 0%, rgba(213, 227, 232, 1) 100%);
+}
